@@ -1,0 +1,55 @@
+Tool used: Gemini
+
+
+
+Prompt:
+
+I am Mari, living in Light City on Ursa Minor Beta with my partner and our two children, aged 9 and 6 (4 people normally). We are moving to Magrathea in 5 weeks and currently packing moving boxes.
+
+
+
+Please analyze the attached photo of my fridge (`fridge.png`) and create:
+
+A clear inventory list of the visible ingredients in the fridge (noting any items containing nuts, such as almond milk or nut mixes).
+A 5-day dinner plan where every meal:
+Uses ingredients we already have as much as possible.
+Takes at most 30 minutes to prepare.
+Is kid-friendly for ages 9 and 6.
+On Day 3, serves 5 people because our friend Sam is visiting, and MUST be 100% nut-free (no nuts, nut milk, or cross-contamination) due to Sam's severe nut allergy.
+An additional grocery shopping list for missing ingredients with estimated prices, keeping the total budget strictly under €60.
+
+
+Result:
+
+Fridge Inventory
+Dairy & Eggs: Skyr yogurt, St Môret cream cheese spread, Activia yogurt cups, whole eggs, Lactel semi-skimmed cow's milk, fresh milk/cream bottle.
+CONTAINS NUTS: Alpro Amande (Almond Milk) carton (strictly separated from Day 3 meal prep).
+Proteins, Deli & Prepared Foods: Sliced deli meats/ham & cured sausage rolls, pre-made wraps/filled baguettes, prepared grain/pasta/chickpea salad, prepared dip/spread, deli tub of prepared salad.
+Fresh Produce: Strawberries, mixed salad greens/lettuce, cherry tomatoes, shredded carrots, red grapes/berries, diced pineapple/mango chunks, whole carrots, red bell pepper, green bell pepper/zucchini, oranges, apples, pears.
+Condiments, Jars & Drinks: Mayonnaise, mustard, ketchup, salad dressing, BBQ/soy sauce, pickles/olives, jams, pesto/tapenade jars (check labels for nuts), orange juice, citrus juice, Coca-Cola, Evian water, San Pellegrino sparkling water.
+
+
+2. 5-Day Quick & Kid-Friendly Dinner Plan (<= 30 Mins)
+
+Day 1: Creamy Ham, Cherry Tomato & Spinach Pasta (4 servings | ~20 mins)
+Day 2: Cheesy Veggie & Egg Frittata with Toast (4 servings | ~25 mins)
+Day 3: Build-Your-Own Chicken & Veggie Fajitas (5 servings — includes Sam | ~25 mins | 100% Nut-Free)
+Day 4: Crispy Chicken Goujons, Carrot Sticks & Deli Picnic Platter (4 servings | ~20 mins)
+Day 5: Quick Egg Fried Rice with Carrots & Bell Pepper (4 servings | ~20 mins)
+
+
+3. Additional Grocery Shopping List (Total: €40.70 — Under €60 Budget)
+
+Chicken breast fillets (~700g): €9.50
+Breaded chicken goujons/tenders (500g): €5.50
+Eggs (6-10 pack): €3.20
+Shredded Emmental or Cheddar (250g): €3.50
+Flour tortillas (nut-free label, 8-10 pack): €2.80
+Mild fajita/taco seasoning packet: €1.50
+Dry pasta (500g): €1.60
+Pre-cooked microwave rice pouches (2 x 250g): €3.60
+Frozen peas & sweetcorn (450g): €2.40
+Oven potato wedges / fries (750g): €2.80
+Crusty baguette or sliced loaf: €1.80
+Soy sauce: €2.50
+Total Estimated Cost: €40.70 (Remaining budget: ~€19.30)

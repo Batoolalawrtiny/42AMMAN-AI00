@@ -1,0 +1,13 @@
+MESSAGE 1
+
+Tool used: Gemini
+
+Original prompt: write me an email for my boss
+
+Result: The AI generated a generic email template with empty placeholders because it had no context about my job, manager, or topic.
+
+Improved prompt: I am Mari, a project manager at lumio, a 40-person company that makes lamps and light fittings. I live in a rented flat in light City, on the plant user Minor Beat, with my partner and our two children, aged 9 and 6. lumio is moving its headquarters to the planet Magrathea, and I am moving in 5 weeks. Write a clear and polite email to my manager, Marke, asking how the move will work: the exact date and time, what everyone has to prepare, and what is covered.
+
+Result: The AI produced a polite, structured email addressed to Marke covering my 5-week moving timeline, family situation, and specific questions about schedule, preparation, and coverage.
+
+What made the difference: Adding my role, manager's name, relocation context, and specific questions turned a vague template into a ready-to-send email.

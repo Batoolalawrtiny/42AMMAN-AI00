@@ -1,0 +1,24 @@
+NOTICE PERIOD IN THE LEASE
+Three (3) months (Article 6.1 of the lease agreement).
+
+2. REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s): 
+1) The rented flat is located in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the Housing Code Appendix.
+2) Employer relocation (Lumio is relocating its headquarters from Light City, Ursa Minor Beta to Magrathea).
+Article(s) of the Housing Code: Article L-213 (specifically 1° and 2°), Article L-210 (mandatory provisions), and the Appendix (High-demand rental areas).
+
+3. EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in 2 to 5 days (assuming standard recorded delivery with acknowledgement of receipt between Ursa Minor Beta and Vogsphere; 0 days if hand-delivered against a signed receipt).
+Earliest possible departure: in 1 month + 2 to 5 days (approximately 32 to 35 days from today, starting on the exact day the landlord receives the notice letter).
+Compatible with the move in 5 weeks: yes
+Explanation: Five weeks equals 35 days. Under Article L-214, the 1-month reduced notice period begins on the date the landlord receives the letter. As long as the letter is received within the next 4 to 5 days (or delivered immediately by hand/bailiff), the 1-month notice period will expire within or right at the 5-week mark. Additionally, under Article L-215, you only owe rent and charges for the duration of the notice period (or even less if a new tenant moves in earlier with the landlord's agreement).
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+| --- | --- | --- |
+| Article 4.1 (Method of payment) | Tenant agrees to pay rent exclusively by direct debit from their bank account. | Article L-220 a) |
+| Article 4.2 (Late payment) | Any late payment automatically incurs a penalty of 10% of the rent per week of delay. | Article L-220 b) |
+| Article 7.3 (Insurance) | Tenant must insure the home exclusively with VOGON INSURANCE. | Article L-220 d) |
+| Article 7.5 (Pets) | Keeping any pet whatsoever in the home is strictly forbidden. | Article L-220 c) |
