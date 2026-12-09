@@ -1,13 +1,23 @@
 MESSAGE 1
-
 Tool used: Gemini
-
 Original prompt: write me an email for my boss
-
 Result: The AI generated a generic email template with empty placeholders because it had no context about my job, manager, or topic.
-
 Improved prompt: I am Mari, a project manager at lumio, a 40-person company that makes lamps and light fittings. I live in a rented flat in light City, on the plant user Minor Beat, with my partner and our two children, aged 9 and 6. lumio is moving its headquarters to the planet Magrathea, and I am moving in 5 weeks. Write a clear and polite email to my manager, Marke, asking how the move will work: the exact date and time, what everyone has to prepare, and what is covered.
-
 Result: The AI produced a polite, structured email addressed to Marke covering my 5-week moving timeline, family situation, and specific questions about schedule, preparation, and coverage.
-
 What made the difference: Adding my role, manager's name, relocation context, and specific questions turned a vague template into a ready-to-send email.
+
+MESSAGE 2
+Tool used: Gemini
+Original prompt: dinner idea
+Result: The AI listed five random dinner options with different ingredients and asked follow-up questions about preferences and prep time because it lacked context.
+Improved prompt: I live in Light City on Ursa Minor Beta with my partner and our two children, aged 9 and 6 (4 people at the table). We are moving in 5 weeks and currently packing moving boxes. Suggest a quick, kid-friendly dinner idea for 4 people that takes at most 30 minutes to prepare between packing boxes.
+Result: The AI suggested a single, practical one-pan recipe (Cheesy Chicken & Broccoli Pasta) tailored for 4 people, kid-friendly, ready in 25 minutes, and easy to clean up while packing.
+What made the difference: Specifying the number of people, children's ages, time limit, and the busy packing situation focused the AI on one realistic, low-cleanup meal.
+
+MESSAGE 3
+Tool used: Gemini
+Original prompt: explain pensions
+Result: The AI gave a long, technical explanation of pension types, financial terms, and comparison tables meant for adults.
+Improved prompt: I am a parent living in Light City on Ursa Minor Beta, and we are moving to the planet Magrathea in 5 weeks. Explain the general concept of how a pension works to my 9-year-old child in simple, everyday language using a fun analogy, in under 150 words.
+Result: The AI used a fun "magic piggy bank" analogy in simple, short paragraphs under 150 words that a 9-year-old child can easily understand.
+What made the difference: Defining the target audience's age, requesting a fun analogy, and setting a strict word limit transformed complex financial jargon into a kid-friendly explanation.
